@@ -1,55 +1,32 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh"
-          content="2;url=https://esportspremierleague.nuttytuna8192.chatgpt.site/">
-    <title>E-Sports Premier League</title>
-    <style>
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: grid;
-            place-items: center;
-            background: #080b14;
-            color: white;
-            font-family: Arial, sans-serif;
-            text-align: center;
-        }
-        h1 {
-            font-size: clamp(35px, 8vw, 80px);
-            margin: 0;
-            color: #ffc940;
-        }
-        a {
-            color: #ffc940;
-        }
-        .loader {
-            width: 40px;
-            height: 40px;
-            border: 3px solid #333;
-            border-top-color: #ffc940;
-            border-radius: 50%;
-            margin: 30px auto;
-            animation: spin 1s linear infinite;
-        }
-        @keyframes spin {
-            to { transform: rotate(360deg); }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b11">
+<meta name="description" content="E-Sports Premier League — discover the E-Sports Cricket League, historic seasons, fixtures, players and champions.">
+<title>E-Sports Premier League</title>
+<link rel="preload" href="assets/barlow-condensed-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="broadcast.css">
+<link rel="stylesheet" href="cinema.css">
+<link rel="stylesheet" href="arena.css">
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+<script src="motion.js" defer></script>
 </head>
 <body>
-    <main>
-        <h1>ESPL</h1>
-        <h2>E-Sports Premier League</h2>
-        <div class="loader"></div>
-        <p>Entering the arena...</p>
-        <a href="https://esportspremierleague.nuttytuna8192.chatgpt.site/">
-            Continue to the website
-        </a>
-    </main>
-</body>
-</html>
+<header class="header">
+  <a class="brand" href="#home" aria-label="ESPL Home"><span class="brand-emblem"><img src="assets/espl-logo.webp" alt=""></span><span><strong>E-SPORTS</strong><small>PREMIER LEAGUE</small></span></a>
+  <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav id="nav" aria-label="Main navigation">
+  <a href="#home" data-nav="home">Home</a><a href="#league" data-nav="league">Cricket League</a><a href="#standings/2" data-nav="standings">Standings</a><a href="#streams/1" data-nav="streams">Livestreams</a><a href="#hall" data-nav="hall">Hall of Fame</a>
+  </nav>
+  <a href="#league" class="header-cta">Explore seasons</a>
+  <button type="button" class="motion-switch" id="motion-switch" aria-pressed="false" title="Toggle decorative motion"><span aria-hidden="true">◉</span> Motion on</button>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="footer"><div class="footer-inner"><div class="logo-footer"><span class="brand-emblem"><img src="assets/espl-logo.webp" alt=""></span><div><strong>E-SPORTS PREMIER LEAGUE</strong><p>Tournament seasons &amp; results</p></div></div><div><a href="#league">Cricket League</a><a href="#hall">Hall of Fame</a><a href="#streams/1">Livestreams</a></div><small>© 2026 E-Sports Premier League</small></div><details class="photo-credits"><summary>Photography &amp; icon credits</summary><p>Illustrative photographs, not ESPL events. <a href="https://commons.wikimedia.org/wiki/File:Kieron_pollard_batting.jpg" target="_blank" rel="noopener noreferrer">Kieron Pollard batting</a> by Harrias and <a href="https://commons.wikimedia.org/wiki/File:Wankhede_ICC_WCF.jpg" target="_blank" rel="noopener noreferrer">Wankhede Stadium, 2011</a> by G patkar. Both via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. Photos shown at responsive crops; no endorsement implied. Platform brand glyphs from <a href="https://simpleicons.org/" target="_blank" rel="noopener noreferrer">Simple Icons</a>; respective brands retain their trademarks.</p></details></footer>
+<dialog id="detail" aria-labelledby="detail-title"><div class="dialog-head"><h2 id="detail-title">Match details</h2><button class="close" aria-label="Close details">✕</button></div><div id="dialog-content"></div></dialog>
+<noscript>Please enable JavaScript to explore the fixtures and standings.</noscript>
+</body></html>
